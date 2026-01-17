@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "412689650174",
+    "project_id": "impostor-app-e03bf",
+    "storage_bucket": "impostor-app-e03bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412689650174:android:4411634b75d9df9258b0af",
+        "android_client_info": {
+          "package_name": "com.example.impostor_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwW5FAjIJzv--0JwTJZ55i9BLosUWpllE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
